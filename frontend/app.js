@@ -1,53 +1,14 @@
-const API_URL = '/api';
-
-async function fetchHealth() {
-  const response = await fetch(`${API_URL}/health`);
-  return response.json();
-}
-
-async function fetchExpenses() {
-  const response = await fetch(`${API_URL}/expenses`);
-  return response.json();
-}
-
-async function addExpense(expense) {
-  const response = await fetch(`${API_URL}/expenses`, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(expense)
-  });
-  return response.json();
-}
-
-async function deleteExpense(id) {
-  const response = await fetch(`${API_URL}/expenses/${id}`, {
-    method: 'DELETE'
-  });
-  return response.json();
-}
-
-function renderExpenses(expenses) {
-  const expensesList = document.getElementById('expenses-list');
-  expensesList.innerHTML = '';
-  expenses.forEach(expense => {
-    const li = document.createElement('li');
-    li.textContent = `${expense.title} - ${expense.amount} - ${expense.category} - ${new Date(expense.created_at).toLocaleString()}`;
-    li.innerHTML += `<button onclick='deleteExpense(${expense.id})'>Delete</button>`;
-    expensesList.appendChild(li);
-  });
-}
+// app.js
 
 async function init() {
-  const health = await fetchHealth();
+  const health = await fetch('/api/health');
   if (!health.ok) {
     document.body.innerHTML = '<div class="error-state">Error: Unable to connect to server</div>';
     return;
   }
 
-  const expenses = await fetchExpenses();
-  renderExpenses(expenses);
+  const expenses = await fetch('/api/expenses');
+  renderExpenses(await expenses.json());
 
   const form = document.getElementById('expense-form');
   form.addEventListener('submit', async (e) => {
@@ -59,9 +20,26 @@ async function init() {
       alert('Invalid input');
       return;
     }
-    const newExpense = await addExpense({ title, amount, category });
-    renderExpenses([newExpense, ...expenses]);
+    const newExpense = await fetch('/api/expenses', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ title, amount, category })
+    });
+    const data = await newExpense.json();
+    renderExpenses([data, ...await expenses.json()]);
     form.reset();
+  });
+}
+
+function renderExpenses(expenses) {
+  const expensesContainer = document.getElementById('expenses-container');
+  expensesContainer.innerHTML = '';
+  expenses.forEach(expense => {
+    const expenseElement = document.createElement('div');
+    expenseElement.innerHTML = `<strong>${expense.title}</strong> - ${expense.amount} - ${expense.category} - ${expense.created_at}`;
+    expensesContainer.appendChild(expenseElement);
   });
 }
 
