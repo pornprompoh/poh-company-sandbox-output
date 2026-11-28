@@ -1,22 +1,16 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const appContainer = document.getElementById('app');
-  const themeToggle = document.createElement('button');
-  themeToggle.textContent = 'Toggle Theme';
-  themeToggle.addEventListener('click', toggleTheme);
-
-  appContainer.appendChild(themeToggle);
-
-  function toggleTheme() {
-    const currentTheme = document.body.getAttribute('data-theme') || 'light';
-    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
-    document.body.setAttribute('data-theme', newTheme);
-    localStorage.setItem('theme', newTheme);
+  const themeToggle = document.getElementById('theme-toggle');
+  
+  function applyTheme(theme) {
+    document.body.setAttribute('data-theme', theme);
+    localStorage.setItem('theme', theme);
   }
 
-  function loadTheme() {
-    const savedTheme = localStorage.getItem('theme') || 'light';
-    document.body.setAttribute('data-theme', savedTheme);
-  }
+  const savedTheme = localStorage.getItem('theme') || 'light';
+  applyTheme(savedTheme);
 
-  loadTheme();
+  themeToggle.addEventListener('click', () => {
+    const current = document.body.getAttribute('data-theme');
+    applyTheme(current === 'light' ? 'dark' : 'light');
+  });
 });
