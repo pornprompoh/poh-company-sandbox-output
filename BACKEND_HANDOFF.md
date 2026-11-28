@@ -2,12 +2,13 @@
 
 - Project: todo-app
 - Mode: Fix / Revision
-- Test Verification: PASS (exit 0 in 491ms)
+- Test Verification: FAIL (exit 1)
 - Start Command: `node src/server.js`
 - Health Path: `/api/health`
 
 ## Files Written
 - `src/server.js`
+- `src/routes/todoRoutes.js`
 
 ## Notes
-Endpoints: GET /api/health, GET/POST /api/todos, PATCH/DELETE /api/todos/:id. Run 'npm run start' to launch on port 4100.
+Run 'npm start' to start the server. QA can access the API endpoints at http://localhost:4100/api/todos and http://localhost:4100/api/health.
