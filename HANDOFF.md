@@ -1,13 +1,14 @@
 # CEO / Manager Handoff
 
 - Project: todo-app
-- Mode: New Project
+- Mode: Revision / Feedback Loop
 - Action: `route_next`
-- Next Node: `pm_ba`
+- Next Node: `frontend_dev`
 - Retries: 0/3
 
 ## Directives
-### Task: Requirements Analysis
-- วิเคราะห์ฟีเจอร์จาก BRIEF.md
-- กำหนด User Stories และ Acceptance Criteria สำหรับ CRUD endpoints และ UI dark-mode
-- เตรียมข้อมูลสำหรับ Architect ในขั้นตอนถัดไป
+# Task: Update package.json
+- Add "start": "node server.js"
+- Add "build": "echo 'No build step required'"
+- Add "test": "echo 'No tests defined'"
+- Ensure the project structure is ready for deployment.
