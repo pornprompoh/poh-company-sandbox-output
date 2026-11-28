@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Hi project",
   "scripts": {
-    "build": "echo 'Build successful'"
+    "start": "node server.mjs",
+    "test": "node --test server.test.mjs"
   }
 }

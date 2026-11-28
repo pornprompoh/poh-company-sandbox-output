@@ -26,6 +26,8 @@ test('Server Integration Tests', async (t) => {
     await t.test('GET /', async () => {
       const res = await fetch(`${baseUrl}/`);
       assert.strictEqual(res.status, 200);
+      const text = await res.text();
+      assert.ok(text.includes('<!DOCTYPE html>'));
     });
   } finally {
     server.close();

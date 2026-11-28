@@ -31,7 +31,9 @@ export function createAppServer() {
       return res.end(JSON.stringify({ message: 'Hi', alignment: 'center' }));
     }
 
-    let filePath = path.join(PUBLIC_DIR, url.pathname === '/' ? 'index.html' : url.pathname);
+    let safePath = path.normalize(url.pathname).replace(/^(\.\.[\\/])+/, '');
+    let filePath = path.join(PUBLIC_DIR, safePath === '/' ? 'index.html' : safePath);
+
     if (!filePath.startsWith(PUBLIC_DIR)) {
       res.writeHead(403); return res.end('Forbidden');
     }
