@@ -1,6 +1,8 @@
 :root {
   --bg-canvas: #ffffff;
   --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --accent: #2563eb;
   --text-display: 72px;
   --text-display-mobile: 48px;
 }
@@ -10,6 +12,7 @@ html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow-x: hidde
 
 .container {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
@@ -30,5 +33,26 @@ html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow-x: hidde
   .greeting { font-size: var(--text-display-mobile); }
 }
 
-.error { color: #dc2626; text-align: center; }
-.retry-btn { margin-top: 16px; height: 44px; padding: 0 24px; cursor: pointer; }
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  color: #b91c1c;
+}
+
+.retry-btn {
+  min-height: 44px;
+  padding: 0 24px;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.retry-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

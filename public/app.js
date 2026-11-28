@@ -21,7 +21,21 @@ function render(text) {
 }
 
 function renderError() {
-  app.innerHTML = '<div class="error"><p>Error loading greeting</p><button class="retry-btn" onclick="location.reload()">Retry</button></div>';
+  app.innerHTML = '';
+  const div = document.createElement('div');
+  div.className = 'error';
+  
+  const p = document.createElement('p');
+  p.textContent = 'Error loading greeting';
+  
+  const btn = document.createElement('button');
+  btn.className = 'retry-btn';
+  btn.textContent = 'Retry';
+  btn.onclick = () => location.reload();
+  
+  div.appendChild(p);
+  div.appendChild(btn);
+  app.appendChild(div);
 }
 
 fetchGreeting();
