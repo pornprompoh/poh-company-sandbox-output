@@ -3,8 +3,8 @@
 - Project: todo-app
 - Mode: Revision / Feedback Loop
 - Action: `route_next`
-- Next Node: `backend_dev`
+- Next Node: `frontend_dev`
 - Retries: 0/3
 
 ## Directives
-1. Implement `src/server.js` using `node:http` to serve `public/index.html` at '/' and handle '/api/health' and '/api/todos'. 2. Ensure `package.json` contains 'start', 'build', and 'test' scripts. 3. Verify server starts on port 4100.
+1. Ensure public/index.html is implemented with dark-mode styling. 2. Verify package.json includes 'start', 'build', and 'test' scripts. 3. Ensure the frontend correctly fetches from /api/todos. 4. Prepare for final visual review.

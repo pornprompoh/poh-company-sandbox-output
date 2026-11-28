@@ -19,7 +19,7 @@ async function addTodo(text) {
 
 async function toggleTodo(id, completed) {
   await fetch(`/api/todos/${id}`, {
-    method: 'PUT',
+    method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ completed })
   });

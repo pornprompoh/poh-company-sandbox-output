@@ -17,3 +17,7 @@ Replace express with built-in node:http in src/server.js, serve public/index.htm
 ## Revision Request (2026-11-28T12:11:49.403Z)
 
 ทำต่อได้เลย
+
+## Revision Request (2026-11-28T12:14:19.844Z)
+
+Run QA, Visual Review (1440px & 390px WebP), and open the GitHub Pull Request.
