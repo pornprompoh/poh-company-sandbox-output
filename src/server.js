@@ -1,58 +1,20 @@
-import http from 'http';
-import fs from 'fs';
+import express from 'express';
 import path from 'path';
-import { todoModel } from './models/todoModel.js';
+import { fileURLToPath } from 'url';
+import { todoController } from './controllers/todoController.js';
+import { healthController } from './controllers/healthController.js';
 
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const app = express();
 const PORT = process.env.PORT || 4100;
 
-const server = http.createServer((req, res) => {
-  const url = new URL(req.url, `http://${req.headers.host}`);
-  
-  if (url.pathname === '/api/health' && req.method === 'GET') {
-    res.writeHead(200, { 'Content-Type': 'application/json' });
-    return res.end(JSON.stringify({ status: 'ok', timestamp: new Date().toISOString() }));
-  }
+app.use(express.json());
+app.use(express.static(path.join(__dirname, '../public')));
 
-  if (url.pathname === '/api/todos' && req.method === 'GET') {
-    res.writeHead(200, { 'Content-Type': 'application/json' });
-    return res.end(JSON.stringify(todoModel.getAll()));
-  }
+app.get('/api/health', healthController.getHealth);
+app.get('/api/todos', todoController.getAllTodos);
+app.post('/api/todos', todoController.createTodo);
+app.patch('/api/todos/:id', todoController.updateTodo);
+app.delete('/api/todos/:id', todoController.deleteTodo);
 
-  if (url.pathname === '/api/todos' && req.method === 'POST') {
-    let body = '';
-    req.on('data', chunk => body += chunk);
-    req.on('end', () => {
-      const { title } = JSON.parse(body);
-      const todo = todoModel.add(title);
-      res.writeHead(201, { 'Content-Type': 'application/json' });
-      res.end(JSON.stringify(todo));
-    });
-    return;
-  }
-
-  if (url.pathname.startsWith('/api/todos/') && req.method === 'PATCH') {
-    const id = url.pathname.split('/')[3];
-    let body = '';
-    req.on('data', chunk => body += chunk);
-    req.on('end', () => {
-      const { completed } = JSON.parse(body);
-      const todo = todoModel.update(id, completed);
-      res.writeHead(200, { 'Content-Type': 'application/json' });
-      res.end(JSON.stringify(todo));
-    });
-    return;
-  }
-
-  if (url.pathname.startsWith('/api/todos/') && req.method === 'DELETE') {
-    const id = url.pathname.split('/')[3];
-    todoModel.delete(id);
-    res.writeHead(200, { 'Content-Type': 'application/json' });
-    res.end(JSON.stringify({ success: true }));
-    return;
-  }
-
-  res.writeHead(404);
-  res.end();
-});
-
-server.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));

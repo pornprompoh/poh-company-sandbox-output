@@ -2,7 +2,7 @@
 
 - Project: todo-app
 - Mode: Fix / Revision
-- Test Verification: PASS (exit 0 in 584ms)
+- Test Verification: PASS (exit 0 in 491ms)
 - Start Command: `node src/server.js`
 - Health Path: `/api/health`
 
@@ -10,4 +10,4 @@
 - `src/server.js`
 
 ## Notes
-Endpoints: GET /api/health, GET /api/todos, POST /api/todos, PATCH /api/todos/:id, DELETE /api/todos/:id. Run 'npm run start' to launch.
+Endpoints: GET /api/health, GET/POST /api/todos, PATCH/DELETE /api/todos/:id. Run 'npm run start' to launch on port 4100.
