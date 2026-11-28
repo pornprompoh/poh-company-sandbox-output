@@ -1,14 +1,13 @@
 # Backend Dev Handoff
 
 - Project: todo-app
-- Mode: Initial Build
-- Test Verification: FAIL (exit 4294963238)
-- Start Command: `node src/server.js`
+- Mode: Fix / Revision
+- Test Verification: PASS (exit 0 in 652ms)
+- Start Command: `npm start`
 - Health Path: `/api/health`
 
 ## Files Written
-- `src/models/todoModel.js`
-- `src/server.js`
+- `package.json`
 
 ## Notes
-Endpoints: GET/POST /api/todos, PUT/DELETE /api/todos/:id. Run 'node src/server.js' to start.
+API endpoints: GET /api/health, GET/POST/PUT/DELETE /api/todos. Run 'npm start' to launch server on port 4100.
