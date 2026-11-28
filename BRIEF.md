@@ -13,3 +13,7 @@ Verify build, tests, visual preview, and open Pull Request
 ## Revision Request (2026-11-28T12:10:29.167Z)
 
 Replace express with built-in node:http in src/server.js, serve public/index.html at "/" and /api/health + /api/todos, then pass QA, Visual Review, and open Pull Request.
+
+## Revision Request (2026-11-28T12:11:49.403Z)
+
+ทำต่อได้เลย

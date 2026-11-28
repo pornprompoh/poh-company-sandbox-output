@@ -7,7 +7,4 @@
 - Retries: 0/3
 
 ## Directives
-### Backend/Dev Handoff
-- Fix `src/server.js` using `node:http` to correctly serve `public/index.html` at `/` and handle API endpoints.
-- Ensure `package.json` includes `start`, `build`, and `test` scripts.
-- Verify the server starts successfully on port 4100 before handing off to QA.
+1. Implement `src/server.js` using `node:http` to serve `public/index.html` at '/' and handle '/api/health' and '/api/todos'. 2. Ensure `package.json` contains 'start', 'build', and 'test' scripts. 3. Verify server starts on port 4100.
