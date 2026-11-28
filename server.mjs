@@ -46,7 +46,7 @@ const server = http.createServer(async (req, res) => {
     return res.end(JSON.stringify({ message: 'Expense deleted' }));
   }
 
-  const filePath = url.pathname === '/' ? './index.html' : `.${url.pathname}`;
+  const filePath = url.pathname === '/' ? './index.html' : path.join('.', url.pathname);
   try {
     const content = await fs.readFile(filePath);
     const ext = path.extname(filePath);
@@ -56,4 +56,4 @@ const server = http.createServer(async (req, res) => {
   } catch { res.writeHead(404); res.end(); }
 });
 
-server.listen(PORT, '127.0.0.1');
+server.listen(PORT, '127.0.0.1', () => console.log(`Server running on port ${PORT}`));

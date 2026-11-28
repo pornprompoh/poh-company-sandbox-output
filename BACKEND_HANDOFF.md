@@ -7,8 +7,8 @@
 - Health Path: `/api/health`
 
 ## Files Written
-- `server.mjs`
 - `package.json`
+- `server.mjs`
 
 ## Notes
-Endpoints: GET /api/health, GET/POST /api/expenses, DELETE /api/expenses/:id. Run 'npm start' to launch server.
+Endpoints: GET /api/health, GET /api/expenses, POST /api/expenses, DELETE /api/expenses/:id. Run 'npm start' to launch server, 'npm test' to run validation.
