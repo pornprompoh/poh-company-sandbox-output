@@ -6,7 +6,7 @@ let todos = [];
 
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, `http://${req.headers.host}`);
-  
+
   if (url.pathname === '/api/health' && req.method === 'GET') {
     res.writeHead(200, { 'Content-Type': 'application/json' });
     return res.end(JSON.stringify({ status: 'ok', timestamp: new Date().toISOString() }));
@@ -56,4 +56,4 @@ const server = http.createServer((req, res) => {
   });
 });
 
-server.listen(process.env.PORT || 4100, '127.0.0.1');
+server.listen(Number(process.env.PORT) || 4100, '127.0.0.1');
