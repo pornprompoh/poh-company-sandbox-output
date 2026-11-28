@@ -14,34 +14,35 @@ async function readDb() {
 export function createAppServer() {
   return http.createServer(async (req, res) => {
     const url = new URL(req.url, `http://${req.headers.host}`);
-
+    
     if (url.pathname === '/api/health') {
       res.writeHead(200, { 'Content-Type': 'application/json' });
       return res.end(JSON.stringify({ ok: true }));
     }
 
-    if (url.pathname === '/api/expenses' && req.method === 'GET') {
-      const data = await readDb();
-      res.writeHead(200, { 'Content-Type': 'application/json' });
-      return res.end(JSON.stringify(data));
-    }
-
-    if (url.pathname === '/api/expenses' && req.method === 'POST') {
-      let body = '';
-      for await (const chunk of req) body += chunk;
-      try {
-        const { title, amount, category } = JSON.parse(body);
-        if (!title || typeof amount !== 'number' || amount <= 0) throw new Error();
-        const newExpense = { id: crypto.randomUUID(), title, amount, category, created_at: new Date().toISOString() };
+    if (url.pathname === '/api/expenses') {
+      if (req.method === 'GET') {
         const data = await readDb();
-        data.push(newExpense);
-        await fs.writeFile(DB_PATH, JSON.stringify(data));
-        res.writeHead(201, { 'Content-Type': 'application/json' });
-        return res.end(JSON.stringify(newExpense));
-      } catch { res.writeHead(400); return res.end(); }
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        return res.end(JSON.stringify(data));
+      }
+      if (req.method === 'POST') {
+        let body = '';
+        for await (const chunk of req) body += chunk;
+        try {
+          const { title, amount, category } = JSON.parse(body);
+          if (!title || typeof amount !== 'number' || amount <= 0 || !['Food', 'Transport', 'Bills', 'Other'].includes(category)) throw new Error();
+          const newExpense = { id: crypto.randomUUID(), title, amount, category, created_at: new Date().toISOString() };
+          const data = await readDb();
+          data.push(newExpense);
+          await fs.writeFile(DB_PATH, JSON.stringify(data));
+          res.writeHead(201, { 'Content-Type': 'application/json' });
+          return res.end(JSON.stringify(newExpense));
+        } catch { res.writeHead(400); return res.end(); }
+      }
     }
 
-    if (url.pathname.startsWith('/api/expenses/') && req.method === 'DELETE') {
+    if (req.method === 'DELETE' && url.pathname.startsWith('/api/expenses/')) {
       const id = url.pathname.split('/').pop();
       let data = await readDb();
       const initialLength = data.length;
@@ -52,10 +53,13 @@ export function createAppServer() {
       return res.end(JSON.stringify({ message: 'Expense deleted' }));
     }
 
-    const target = url.pathname === '/' ? 'frontend/index.html' : path.join('frontend', url.pathname);
+    const safePath = url.pathname === '/' ? 'frontend/index.html' : path.join('frontend', url.pathname);
+    const fullPath = path.join(__dirname, safePath);
+    if (!fullPath.startsWith(__dirname)) { res.writeHead(403); return res.end(); }
+
     try {
-      const content = await fs.readFile(path.join(__dirname, target));
-      const ext = path.extname(target);
+      const content = await fs.readFile(fullPath);
+      const ext = path.extname(fullPath);
       const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
       res.writeHead(200, { 'Content-Type': mime[ext] || 'text/plain' });
       res.end(content);
