@@ -4,7 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 const PORT = Number(process.env.PORT) || 4100;
-const DB_PATH = './db/data.json';
+const DB_PATH = './db_data.json';
 
 async function readDb() {
   try { return JSON.parse(await fs.readFile(DB_PATH, 'utf-8')); } catch { return []; }
@@ -28,9 +28,7 @@ const server = http.createServer(async (req, res) => {
     let body = '';
     for await (const chunk of req) body += chunk;
     const { title, amount, category } = JSON.parse(body);
-    if (!title || amount <= 0) {
-      res.writeHead(400); return res.end();
-    }
+    if (!title || amount <= 0) { res.writeHead(400); return res.end(); }
     const newExpense = { id: crypto.randomUUID(), title, amount, category, created_at: new Date().toISOString() };
     const data = await readDb();
     data.push(newExpense);
@@ -48,7 +46,14 @@ const server = http.createServer(async (req, res) => {
     return res.end(JSON.stringify({ message: 'Expense deleted' }));
   }
 
-  res.writeHead(404); res.end();
+  const filePath = url.pathname === '/' ? './index.html' : `.${url.pathname}`;
+  try {
+    const content = await fs.readFile(filePath);
+    const ext = path.extname(filePath);
+    const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css' };
+    res.writeHead(200, { 'Content-Type': mime[ext] || 'text/plain' });
+    res.end(content);
+  } catch { res.writeHead(404); res.end(); }
 });
 
 server.listen(PORT, '127.0.0.1');
