@@ -11,4 +11,4 @@
 - `src/routes/todoRoutes.js`
 
 ## Notes
-Run 'npm start' to start the server. QA can access the API endpoints at http://localhost:4100/api/todos and http://localhost:4100/api/health.
+To run the server, execute 'npm run start'. To run tests, execute 'npm run test'. The health check endpoint is available at '/api/health'.
