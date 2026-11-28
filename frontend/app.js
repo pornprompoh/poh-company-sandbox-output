@@ -1,46 +1,48 @@
-// app.js
+const form = document.getElementById('expense-form');
+const expensesContainer = document.getElementById('expenses-container');
 
-async function init() {
-  const health = await fetch('/api/health');
-  if (!health.ok) {
-    document.body.innerHTML = '<div class="error-state">Error: Unable to connect to server</div>';
-    return;
+async function fetchExpenses() {
+  try {
+    const response = await fetch('/api/expenses');
+    if (!response.ok) throw new Error('Failed to fetch');
+    const data = await response.json();
+    renderExpenses(data);
+  } catch (err) {
+    expensesContainer.textContent = 'Error loading expenses.';
   }
-
-  const expenses = await fetch('/api/expenses');
-  renderExpenses(await expenses.json());
-
-  const form = document.getElementById('expense-form');
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const title = document.getElementById('title').value;
-    const amount = parseFloat(document.getElementById('amount').value);
-    const category = document.getElementById('category').value;
-    if (!title || amount <= 0) {
-      alert('Invalid input');
-      return;
-    }
-    const newExpense = await fetch('/api/expenses', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify({ title, amount, category })
-    });
-    const data = await newExpense.json();
-    renderExpenses([data, ...await expenses.json()]);
-    form.reset();
-  });
 }
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const formData = new FormData(form);
+  const payload = {
+    title: formData.get('title'),
+    amount: parseFloat(formData.get('amount')),
+    category: formData.get('category')
+  };
+
+  const response = await fetch('/api/expenses', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  });
+
+  if (response.ok) {
+    form.reset();
+    fetchExpenses();
+  }
+});
 
 function renderExpenses(expenses) {
-  const expensesContainer = document.getElementById('expenses-container');
   expensesContainer.innerHTML = '';
   expenses.forEach(expense => {
-    const expenseElement = document.createElement('div');
-    expenseElement.innerHTML = `<strong>${expense.title}</strong> - ${expense.amount} - ${expense.category} - ${expense.created_at}`;
-    expensesContainer.appendChild(expenseElement);
+    const div = document.createElement('div');
+    div.className = 'expense-item';
+    const span = document.createElement('span');
+    span.textContent = `${expense.title} | ${expense.amount} | ${expense.category}`;
+    div.appendChild(span);
+    expensesContainer.appendChild(div);
   });
 }
 
-init();
+fetchExpenses();

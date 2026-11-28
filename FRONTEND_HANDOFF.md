@@ -10,4 +10,4 @@
 - `package.json`
 
 ## Notes
-Ensure 'build.mjs' is created with the necessary build logic.
+Removed the broken build script. Frontend now uses safe DOM manipulation and proper state refreshing after POST requests.
