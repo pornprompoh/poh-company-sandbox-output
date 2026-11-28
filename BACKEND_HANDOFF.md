@@ -3,12 +3,13 @@
 - Project: Expense-Tracker
 - Mode: Fix / Revision
 - Test Verification: FAIL (exit 1)
+- Internal Self-Heal Passes: 2 (Still Failing)
 - Start Command: `node server.mjs`
 - Health Path: `/api/health`
 
 ## Files Written
-- `package.json`
 - `server.mjs`
+- `server.test.mjs`
 
 ## Notes
-Endpoints: GET /api/health, GET /api/expenses, POST /api/expenses, DELETE /api/expenses/:id. Run 'npm start' to launch server, 'npm test' to run validation.
+Fixed the module format and syntax mismatch by ensuring consistent use of ESM syntax and `.mjs` extensions.
