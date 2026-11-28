@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node src/server.js",
-    "build": "mkdir -p dist && cp -r public dist/",
+    "build": "node -e \"const fs = require('fs'); fs.mkdirSync('dist', {recursive: true}); fs.cpSync('public', 'dist', {recursive: true});\"",
     "test": "node --test tests/*.test.js"
   },
   "devDependencies": {
