@@ -2,13 +2,12 @@
 
 - Project: Expense-Tracker
 - Mode: Fix / Revision
-- Test Verification: PASS (exit 0 in 316ms)
+- Test Verification: PASS (exit 0 in 206ms)
 - Start Command: `node server.mjs`
 - Health Path: `/api/health`
 
 ## Files Written
 - `server.mjs`
-- `server.test.mjs`
 
 ## Notes
-Endpoints: GET /api/health, GET /api/expenses, POST /api/expenses, DELETE /api/expenses/:id. Run with 'npm start' or 'npm test'.
+Ensure the frontend files are correctly placed in the 'frontend' directory. Run 'node server.mjs' to start the server and 'node --test server.test.mjs' to run the tests.

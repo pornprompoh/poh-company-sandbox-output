@@ -19,7 +19,7 @@ export function createAppServer() {
       res.writeHead(200, { 'Content-Type': 'application/json' });
       return res.end(JSON.stringify({ ok: true }));
     }
-
+    
     if (url.pathname === '/api/expenses') {
       if (req.method === 'GET') {
         const data = await readDb();
@@ -41,7 +41,7 @@ export function createAppServer() {
         } catch { res.writeHead(400); return res.end(); }
       }
     }
-
+    
     if (req.method === 'DELETE' && url.pathname.startsWith('/api/expenses/')) {
       const id = url.pathname.split('/').pop();
       let data = await readDb();
@@ -52,11 +52,11 @@ export function createAppServer() {
       res.writeHead(200, { 'Content-Type': 'application/json' });
       return res.end(JSON.stringify({ message: 'Expense deleted' }));
     }
-
+    
     const safePath = url.pathname === '/' ? 'frontend/index.html' : path.join('frontend', url.pathname);
     const fullPath = path.join(__dirname, safePath);
     if (!fullPath.startsWith(__dirname)) { res.writeHead(403); return res.end(); }
-
+    
     try {
       const content = await fs.readFile(fullPath);
       const ext = path.extname(fullPath);
