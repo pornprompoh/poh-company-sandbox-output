@@ -13,33 +13,31 @@ const server = http.createServer((req, res) => {
       if (err) {
         res.writeHead(500, { 'Content-Type': 'text/plain' });
         res.end('Internal Server Error');
-      } else {
-        res.writeHead(200, { 'Content-Type': 'text/html' });
-        res.end(data);
+        return;
       }
+      res.writeHead(200, { 'Content-Type': 'text/html' });
+      res.end(data);
     });
-  } else if (pathname === '/api/health') {
-    res.writeHead(200, { 'Content-Type': 'application/json' });
-    res.end(JSON.stringify({ status: 'ok', timestamp: new Date().toISOString() }));
-  } else if (pathname.startsWith('/api/todos')) {
-    const method = req.method;
-    const idMatch = pathname.match(/\/api\/todos\/([a-zA-Z0-9]+)/);
-    const id = idMatch ? idMatch[1] : null;
+  } else if (pathname.startsWith('/api/')) {
+    if (pathname === '/api/health') {
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({ status: 'ok', timestamp: new Date().toISOString() }));
+    } else if (pathname.startsWith('/api/todos')) {
+      const method = req.method;
+      const idMatch = pathname.match(//api/todos/([^/]+)/);
+      const id = idMatch ? idMatch[1] : null;
 
-    if (method === 'GET') {
-      if (id) {
-        // Handle GET /api/todos/:id
-      } else {
-        // Handle GET /api/todos
-      }
-    } else if (method === 'POST') {
-      // Handle POST /api/todos
-    } else if (method === 'PUT') {
-      if (id) {
+      if (method === 'GET') {
+        if (id) {
+          // Handle GET /api/todos/:id
+        } else {
+          // Handle GET /api/todos
+        }
+      } else if (method === 'POST') {
+        // Handle POST /api/todos
+      } else if (method === 'PUT') {
         // Handle PUT /api/todos/:id
-      }
-    } else if (method === 'DELETE') {
-      if (id) {
+      } else if (method === 'DELETE') {
         // Handle DELETE /api/todos/:id
       }
     }
