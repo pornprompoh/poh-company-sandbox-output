@@ -8,7 +8,6 @@
 
 ## Files Written
 - `src/server.js`
-- `src/routes/todoRoutes.js`
 
 ## Notes
-To run the server, execute 'npm run start'. To run tests, execute 'npm run test'. The health check endpoint is available at '/api/health'.
+Run 'node src/server.js' to start the server. QA can access the health check at http://127.0.0.1:4100/api/health. Additional endpoints for todos need to be implemented in the server.js file.

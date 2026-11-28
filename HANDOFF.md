@@ -7,7 +7,7 @@
 - Retries: 0/3
 
 ## Directives
-# Backend/Dev Handoff
-- Fix the routing logic in the Node.js server to correctly serve `index.html` at the `/` route.
-- Ensure the server is correctly configured to handle static files or the root endpoint as per the brief.
-- Verify that the server starts on port 4100 and serves the UI correctly.
+### Backend/Dev Handoff
+- Fix `src/server.js` using `node:http` to correctly serve `public/index.html` at `/` and handle API endpoints.
+- Ensure `package.json` includes `start`, `build`, and `test` scripts.
+- Verify the server starts successfully on port 4100 before handing off to QA.

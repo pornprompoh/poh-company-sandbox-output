@@ -9,3 +9,7 @@ Ensure package.json has start, build, and test scripts and finalize the Pull Req
 ## Revision Request (2026-11-28T12:03:06.392Z)
 
 Verify build, tests, visual preview, and open Pull Request
+
+## Revision Request (2026-11-28T12:10:29.167Z)
+
+Replace express with built-in node:http in src/server.js, serve public/index.html at "/" and /api/health + /api/todos, then pass QA, Visual Review, and open Pull Request.
