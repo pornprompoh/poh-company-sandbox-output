@@ -1,14 +1,7 @@
 # Backend Dev Handoff
 
 - Project: Love-Mook
-- Mode: Fix / Revision
-- Test Verification: PASS (exit 0 in 321ms)
-- Start Command: `node server.mjs`
-- Health Path: `/api/health`
-
-## Files Written
-- `index.html`
-- `style.css`
+- Backend Required: No (static/client-only project)
 
 ## Notes
-Ensure the server is running and accessible at http://127.0.0.1:4100 to see the changes.
+Ensure the server is running locally to test the changes. Access the health check at http://127.0.0.1:4100/api/health and the frontend at http://127.0.0.1:4100.
