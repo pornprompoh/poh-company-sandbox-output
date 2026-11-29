@@ -1,0 +1,8 @@
+{
+  "name": "love-mook",
+  "version": "1.0.0",
+  "description": "Frontend for Love-Mook",
+  "scripts": {
+    "build": "echo 'Build successful'"
+  }
+}

@@ -32,4 +32,5 @@ p { color: #888; line-height: 1.6; }
 .footer { margin-top: 25px; font-weight: 600; color: #ff9aa2; }
 @media (max-width: 390px) {
     h1 { font-size: 1.5rem; }
+    p { font-size: 0.8rem; }
 }
