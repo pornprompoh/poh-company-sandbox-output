@@ -1,13 +1,14 @@
 # CEO / Manager Handoff
 
 - Project: Hi
-- Mode: New Project
+- Mode: Revision / Feedback Loop
 - Action: `route_next`
-- Next Node: `pm_ba`
+- Next Node: `frontend_dev`
 - Retries: 0/3
 
 ## Directives
-### Scope: Static Web
-- Objective: Create a minimal static page displaying the text 'Hi'.
-- Requirements: Single HTML file with basic structure, no external dependencies required.
-- Deliverable: A clean, responsive HTML file (index.html) with the text 'Hi' centered.
+### Frontend Directive: Centering Layout
+- Objective: Update the existing index.html to center the text 'Hi' both horizontally and vertically.
+- Constraint: Use CSS Flexbox or Grid on the body/container to ensure perfect centering.
+- Scope: Static Web (Frontend only).
+- Deliverable: Modified index.html with centered content.
