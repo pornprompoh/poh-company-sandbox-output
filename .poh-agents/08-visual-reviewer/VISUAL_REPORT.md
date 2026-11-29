@@ -1,12 +1,12 @@
 # Visual Review Report
 
 - Project: Love-Mook
-- Evaluation Mode: Gemini Vision + Deterministic Layout Audit
+- Evaluation Mode: Deterministic Playwright Layout Audit (dom_check_queue — Vision cooldown (24s))
 - Overall Status: **PASS**
 - Measured Viewport Metrics: 1440px(scrollWidth=1440/1440px, h1=32px, body=16px) | 390px(scrollWidth=390/390px, h1=32px, body=16px)
 - Uploaded WebP Screenshots (2):
-  - `1440px`: `software-house/love-mook/1440px-1795973199155-9.webp`
-  - `390px`: `software-house/love-mook/390px-1795973199849-10.webp`
+  - `1440px`: `software-house/love-mook/1440px-1795973989057-1.webp`
+  - `390px`: `software-house/love-mook/390px-1795973989806-2.webp`
 
 ## Deterministic Layout Audit
 All 6 deterministic Playwright layout & design-token checks passed across all viewports.
