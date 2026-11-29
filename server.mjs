@@ -1,12 +1,18 @@
 import { createServer } from 'http';
 import { readFile } from 'fs/promises';
 import { join, extname } from 'path';
+import { fileURLToPath } from 'url';
 
-const PORT = 4100;
+const PORT = Number(process.env.PORT) || 4100;
 const MIME_TYPES = {
   '.html': 'text/html',
   '.css': 'text/css',
-  '.js': 'text/javascript'
+  '.js': 'text/javascript',
+  '.mjs': 'text/javascript',
+  '.json': 'application/json',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.ico': 'image/x-icon'
 };
 
 export const createAppServer = () => {
@@ -24,6 +30,6 @@ export const createAppServer = () => {
   });
 };
 
-if (process.env.NODE_ENV !== 'test') {
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   createAppServer().listen(PORT, () => console.log(`Server running at http://127.0.0.1:${PORT}`));
 }
