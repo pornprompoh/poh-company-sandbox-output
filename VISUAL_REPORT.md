@@ -4,8 +4,8 @@
 - Evaluation Mode: Gemini Vision
 - Overall Status: **FAIL**
 - Uploaded WebP Screenshots (2):
-  - `1440px`: `software-house/hi/1440px-1795954115800-25.webp`
-  - `390px`: `software-house/hi/390px-1795954116522-26.webp`
+  - `1440px`: `software-house/hi/1440px-1795954132361-27.webp`
+  - `390px`: `software-house/hi/390px-1795954132841-28.webp`
 
 ## Playwright Diagnostics
 Viewport 1440px (1440x900, 2684 bytes WebP):
