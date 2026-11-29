@@ -4,8 +4,8 @@
 - Evaluation Mode: Gemini Vision
 - Overall Status: **FAIL**
 - Uploaded WebP Screenshots (2):
-  - `1440px`: `software-house/hi/1440px-1795949992987-5.webp`
-  - `390px`: `software-house/hi/390px-1795949993253-6.webp`
+  - `1440px`: `software-house/hi/1440px-1795950009295-7.webp`
+  - `390px`: `software-house/hi/390px-1795950009881-8.webp`
 
 ## Playwright Diagnostics
 Viewport 1440px (1440x900, 2684 bytes WebP):
@@ -17,4 +17,4 @@ Viewport 390px (390x844, 1090 bytes WebP):
 - pageErrors=0, consoleErrors=0, failedRequests=0
 
 ## Findings
-- **[HIGH · both]** Typography size does not match DESIGN.md specifications. Desktop is significantly smaller than 72px, and Mobile is smaller than 48px. → Fix: Apply 'font-size: 72px' for desktop via media query and 'font-size: 48px' for mobile. Ensure 'line-height: 1' is explicitly set on the h1 element.
+- **[HIGH · both]** Typography size does not match DESIGN.md specifications. Desktop is significantly smaller than 72px, and Mobile is smaller than 48px. → Fix: Apply 'font-size: 72px' for desktop and 'font-size: 48px' for mobile (via media query) to the h1 element. Ensure 'line-height: 1' is set.
