@@ -1,0 +1,9 @@
+{
+  "name": "mooky",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node server.test.mjs"
+  }
+}

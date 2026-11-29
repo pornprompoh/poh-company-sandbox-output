@@ -1,0 +1,19 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { createAppServer } from './server.mjs';
+
+test('Server Lifecycle', async () => {
+  const server = createAppServer();
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  const port = server.address().port;
+  const baseUrl = `http://127.0.0.1:${port}`;
+
+  try {
+    const health = await fetch(`${baseUrl}/api/health`);
+    assert.strictEqual(health.status, 200);
+    const index = await fetch(`${baseUrl}/`);
+    assert.strictEqual(index.status, 200);
+  } finally {
+    server.close();
+  }
+});
