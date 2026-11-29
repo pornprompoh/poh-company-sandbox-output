@@ -1,0 +1,10 @@
+{
+  "name": "hi",
+  "version": "1.0.0",
+  "description": "Hi project",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test server.test.mjs",
+    "build": "node --test server.test.mjs"
+  }
+}
