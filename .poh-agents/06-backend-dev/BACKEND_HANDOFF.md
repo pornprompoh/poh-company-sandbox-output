@@ -4,4 +4,4 @@
 - Backend Required: No (static/client-only project)
 
 ## Notes
-Ensure the server is running and accessible at http://127.0.0.1:4100 to test the changes.
+Ensure 'index.js' exists and is correctly referenced in HTML. Run tests with 'node --test server.test.mjs' and start server with 'node server.mjs'.
