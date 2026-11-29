@@ -1,12 +1,19 @@
 # Visual Review Report
 
 - Project: Love-Mook
-- Evaluation Mode: Deterministic Playwright Layout Audit (dom_check_queue — Provider "gemini" is in cooldown (111808ms remaining))
+- Evaluation Mode: Deterministic Playwright Layout Audit (dom_check_queue — gemini/gemini-3.1-flash-lite: gemini HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+])
 - Overall Status: **PASS**
 - Measured Viewport Metrics: 1440px(scrollWidth=1440/1440px, h1=32px, body=16px) | 390px(scrollWidth=390/390px, h1=32px, body=16px)
 - Uploaded WebP Screenshots (2):
-  - `1440px`: `software-house/love-mook/1440px-1795972641699-5.webp`
-  - `390px`: `software-house/love-mook/390px-1795972642208-6.webp`
+  - `1440px`: `software-house/love-mook/1440px-1795972754618-7.webp`
+  - `390px`: `software-house/love-mook/390px-1795972755164-8.webp`
 
 ## Deterministic Layout Audit
 All 6 deterministic Playwright layout & design-token checks passed across all viewports.
