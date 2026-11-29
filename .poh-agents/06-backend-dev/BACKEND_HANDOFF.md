@@ -4,4 +4,4 @@
 - Backend Required: No (static/client-only project)
 
 ## Notes
-Ensure 'index.js' exists and is correctly referenced in HTML. Run tests with 'node --test server.test.mjs' and start server with 'node server.mjs'.
+Run 'node server.mjs' to start the server. Run 'node --test server.test.mjs' to verify the server and health endpoint.
