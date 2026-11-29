@@ -5,12 +5,9 @@
   --text-secondary: #6b7280;
   --accent: #2563eb;
   --font-sans: 'Inter', system-ui, sans-serif;
-  --text-base: 16px;
   --text-display: 72px;
   --text-display-mobile: 48px;
   --font-weight-bold: 700;
-  --spacing-4: 4px;
-  --spacing-8: 8px;
   --spacing-16: 16px;
   --radius-md: 8px;
 }
