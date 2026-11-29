@@ -1,12 +1,12 @@
 # Visual Review Report
 
 - Project: Mooky
-- Evaluation Mode: Gemini Vision + Deterministic Layout Audit
+- Evaluation Mode: Deterministic Playwright Layout Audit (dom_check_queue — Vision cooldown (11s))
 - Overall Status: **PASS**
 - Measured Viewport Metrics: 1440px(scrollWidth=1440/1440px, h1=32px, body=16px) | 390px(scrollWidth=390/390px, h1=24px, body=16px)
 - Uploaded WebP Screenshots (2):
-  - `1440px`: `software-house/mooky/1440px-1795974439906-5.webp`
-  - `390px`: `software-house/mooky/390px-1795974440259-6.webp`
+  - `1440px`: `software-house/mooky/1440px-1795974574141-7.webp`
+  - `390px`: `software-house/mooky/390px-1795974574483-8.webp`
 
 ## Deterministic Layout Audit
 All 6 deterministic Playwright layout & design-token checks passed across all viewports.
