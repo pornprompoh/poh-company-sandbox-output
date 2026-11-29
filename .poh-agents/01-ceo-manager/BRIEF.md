@@ -35,3 +35,7 @@
 ## Revision Request (2026-11-29T15:57:35.708Z)
 
 แก้ไขหน้าเว็บเดิม เพิ่มคำว่า LOVE MOOK ลงไปต่อท้ายการ์ด
+
+## Revision Request (2026-11-29T16:07:13.719Z)
+
+ไม่ต้องแก้โค้ดเดิมที่เพิ่ม 'LOVE MOOK' แล้ว (Frontend/Backend/QA ทำครบแล้ว) ให้ข้ามไปที่ node visual_reviewer เพื่อตรวจภาพหน้าจอ 1440px/390px แล้วส่งต่อ devops_release ปิดงานให้เสร็จสมบูรณ์
