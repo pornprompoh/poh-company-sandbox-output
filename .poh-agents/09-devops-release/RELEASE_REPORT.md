@@ -6,34 +6,38 @@
 - Branch: `feat/software-house-love-mook`
 - Base Branch: `main`
 - Pull Request (#5, updated): https://github.com/pornprompoh/poh-company-sandbox-output/pull/5
-- Commits in Branch: 13
+- Commits in Branch: 15
 
 ## PR Description
 ## Summary
-Finalize Love-Mook static site after UI text update and full QA/visual verification.
+
+Updated h1 font sizes for 1440px and 390px views, and added 'LOVE MOOK' text to the card.
 
 ## Implemented Features
-- Updated footer text to "รักนะจุ้บๆ".
-- Added LOVE MOOK label to the card.
-- Completed visual review at 1440px & 390px.
+- Updated `index.html` to include responsive typography and centered layout.
+- Added 'LOVE MOOK' text to the card.
 
 ## API Endpoints
-- `/api/health` – health check (backend server).
+N/A
 
 ## Database Migration
-- None (static site).
+N/A
 
-## QA Verification
-- Build: **PASS** (exit 0, 863ms)
-- Test: **PASS** (exit 0, 387ms)
-- Dev Server: **PASS** (GET / → 200, GET /api/health → 200)
+## QA Gate Verification
+- **Build** [PASS]: exit 0 (655ms)
+- **Test** [PASS]: exit 0 (317ms)
+- **Dev Server** [PASS]: GET / -> HTTP 200 on port 4100
 
 ## Visual Review
-- 1440px viewport: **PASS** (WebP screenshot `software-house/love-mook/1440px-1795970145723-5.webp`)
-- 390px viewport: **PASS** (WebP screenshot `software-house/love-mook/390px-1795970146113-6.webp`)
+- **1440px**: `1440px-1795972529278-3.webp`
+- **390px**: `390px-1795972529955-4.webp`
 
 ## Local Run Commands
 ```bash
-npm ci
-npm run start   # starts server.mjs on 127.0.0.1:4100
+# Run the development server
+node server.mjs
 ```
+
+## Notes
+- Ensured no backend changes were required.
+- Updated frontend files for responsive design and centered layout.
