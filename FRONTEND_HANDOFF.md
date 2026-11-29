@@ -2,10 +2,12 @@
 
 - Project: Hi
 - Mode: Fix / Revision
-- Build Verification: PASS (exit 0 in 194ms)
+- Build Verification: FAIL (exit 1)
+- Internal Self-Heal Passes: 2 (Still Failing)
 
 ## Files Written
 - `public/styles.css`
+- `package.json`
 
 ## Notes
-Adjusted media query breakpoint to 390px to match mobile design specs. Verified font-size and line-height constraints. No changes needed to server or app.js logic.
+The build command has been updated to use 'server.mjs' instead of 'build.mjs'.
