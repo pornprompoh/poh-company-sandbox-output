@@ -2,12 +2,13 @@
 
 - Project: Hi
 - Mode: Fix / Revision
-- Test Verification: PASS (exit 0 in 493ms)
+- Test Verification: PASS (exit 0 in 196ms)
 - Start Command: `node server.mjs`
 - Health Path: `/api/health`
 
 ## Files Written
-- `public/styles.css`
+- `server.mjs`
+- `server.test.mjs`
 
 ## Notes
-No API endpoints to test. Ensure static frontend files are correctly served.
+Server runs on 127.0.0.1:4100. Endpoints: GET /api/health, GET /api/greeting. Static files served from /public.
