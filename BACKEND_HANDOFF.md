@@ -11,4 +11,4 @@
 - `server.test.mjs`
 
 ## Notes
-API: GET /api/health (200), GET /api/greeting (200). Static files served from /public. Run with 'npm start' or 'npm test'.
+API endpoints: GET /api/health, GET /api/greeting. Static files served from /public. Run with 'npm start' or 'npm test'.
