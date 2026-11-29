@@ -1,12 +1,14 @@
 # Frontend Dev Handoff
 
 - Project: Mooky
-- Mode: Initial Build
-- Build Verification: Not run (no build script detected)
+- Mode: Fix / Revision
+- Build Verification: PASS (exit 0 in 90ms, self-healed in 1 pass(es))
+- Internal Self-Heal Passes: 1 (Resolved)
 
 ## Files Written
 - `index.html`
-- `style.css`
+- `scripts/build.mjs`
+- `package.json`
 
 ## Notes
-Save both files in the same folder and open index.html in any web browser. The design is fully responsive and uses Google Fonts for a friendly aesthetic.
+Build script added to verify file integrity. The server now correctly serves the static files from the root directory.
