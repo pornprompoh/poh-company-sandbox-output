@@ -3,8 +3,11 @@
 - Project: Love-Mook
 - Mode: Revision / Feedback Loop
 - Action: `route_next`
-- Next Node: `visual_reviewer`
+- Next Node: `frontend_dev`
 - Retries: 0/3
 
 ## Directives
-ตรวจสอบภาพหน้าจอ Love-Mook ที่ 1440px และ 390px ตามรายการใน checklist แล้วส่งต่อให้ DevOps ปล่อยงาน
+### Task: Update Text Content
+- Target File: `index.html`
+- Change: Locate the footer text currently reading 'ด้วยรักเสมอ' and update it to 'รักนะจุ้บๆ'.
+- Constraint: Do not modify CSS, layout, or any other HTML elements. Maintain existing styling and alignment.
