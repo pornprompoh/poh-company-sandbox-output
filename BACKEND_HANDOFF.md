@@ -2,12 +2,13 @@
 
 - Project: Hi
 - Mode: Fix / Revision
-- Test Verification: FAIL (exit 1)
+- Test Verification: PASS (exit 0 in 255ms)
 - Start Command: `node server.mjs`
 - Health Path: `/api/health`
 
 ## Files Written
 - `server.mjs`
+- `server.test.mjs`
 
 ## Notes
-Ensure static frontend files are correctly placed in the 'public' directory. Run 'node --test server.test.mjs' to verify tests. Start server with 'node server.mjs'.
+API endpoints: GET /api/health, GET /api/greeting. Run with 'npm start' or test with 'npm test'.
