@@ -9,31 +9,35 @@
 - Commits in Branch: 15
 
 ## PR Description
-## Summary
-
-Updated the text for the Love-Mook card to reflect the latest changes.
+# Summary
+Release of Love‑Mook static site with final UI revisions (text updates, additional POH box, responsive h1 sizing).
 
 ## Implemented Features
-- Changed the final text from 'ด้วยรักเสมอ' to 'รักนะจุ้บๆ' in `index.html`.
-- Ensured the card design remains consistent with the previous version.
+- Updated card footer text to "รักนะจุ้บๆ".
+- Changed greeting line to "ถึง Mook คนสวย".
+- Added a new centered box with label "POH".
+- Restored original love message content as requested.
+- Ensured responsive font sizes for 1440px and 390px viewports.
 
 ## API Endpoints
-N/A
+- None (static site).
 
 ## Database Migration
-N/A
+- None.
 
-## QA Build/Test/Dev Server
-- **Build** [PASS]: exit 0 (655ms)
-- **Test** [PASS]: exit 0 (317ms)
-- **Dev Server** [PASS]: GET / -> HTTP 200 on port 4100
+## QA Verification
+- **Build**: PASS (exit 0, 655 ms)
+- **Test**: PASS (exit 0, 317 ms)
+- **Dev Server**: PASS – GET `/` → 200 on port 4100.
 
-## Visual Review (1440px/390px)
-- 1440px: `software-house/love-mook/1440px-1795972754618-7.webp`
-- 390px: `software-house/love-mook/390px-1795972755164-8.webp`
+## Visual Review (1440px / 390px)
+- All deterministic Playwright layout checks passed.
+- No horizontal overflow, broken images, or console errors.
+- Screenshots: `1440px‑...webp`, `390px‑...webp`.
 
 ## Local Run Commands
 ```bash
-# Run the development server
-node server.mjs
+npm ci            # install exact dependencies
+npm run build     # generate any build artifacts (no‑op for static)
+pm start         # start dev server (node server.mjs)
 ```

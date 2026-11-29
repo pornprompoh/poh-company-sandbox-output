@@ -3,8 +3,8 @@
 - Project: Love-Mook
 - Mode: Revision / Feedback Loop
 - Action: `route_next`
-- Next Node: `devops_release`
+- Next Node: `visual_reviewer`
 - Retries: 0/3
 
 ## Directives
-The project 'Love-Mook' is verified and stable. Please finalize the release package and confirm the deployment status.
+ตรวจสอบหน้าเว็บ 'Love-Mook' บน Viewport 1440px และ 390px แล้วให้ยืนยันว่าไม่มีปัญหาใดๆ ที่ต้องแก้ไข
