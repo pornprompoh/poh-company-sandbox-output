@@ -1,83 +1,22 @@
-* { box-sizing: border-box; margin: 0; padding: 0; }
 body {
-  font-family: 'Mali', cursive;
-  background-color: #fff5f7;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  overflow-x: hidden;
-  padding: 20px;
+  height: 100vh;
+  background-color: #f0f0f0;
 }
-
-.container { width: 100%; max-width: 400px; }
-
-.card {
-  background: white;
-  padding: 40px 20px;
-  border-radius: 30px;
-  box-shadow: 0 10px 30px rgba(255, 182, 193, 0.3);
+.container {
   text-align: center;
-  border: 2px solid #ffccd5;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
-
-.heart {
-  font-size: 50px;
-  animation: pulse 1.5s infinite ease-in-out;
-  margin-bottom: 20px;
-}
-
-@keyframes pulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.2); }
-}
-
-h1.centered { margin-bottom: 15px; font-size: 2rem; }
-
-p { color: #888; line-height: 1.6; }
-
-.footer { margin-top: 25px; font-weight: 600; color: #ff9aa2; }
-
-@media (max-width: 390px) {
-  h1 { font-size: 1.5rem; }
-  p { font-size: 0.8rem; }
-}
-
-    font-family: 'Mali', cursive;
-    background-color: #fff5f7;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    overflow-x: hidden;
-    padding: 20px;
-}
-.container { width: 100%; max-width: 400px; }
-.card {
-    background: white;
-    padding: 40px 20px;
-    border-radius: 30px;
-    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.3);
-    text-align: center;
-    border: 2px solid #ffccd5;
-}
-.heart {
-    font-size: 50px;
-    animation: pulse 1.5s infinite ease-in-out;
-    margin-bottom: 20px;
-}
-@keyframes pulse {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.2); }
-}
-h1 { color: #ff6b8b; margin-bottom: 15px; font-size: 2rem; }
-
-@media (max-width: 768px) {
-  h1 { font-size: 1.5rem; }
-}
-p { color: #888; line-height: 1.6; }
-.footer { margin-top: 25px; font-weight: 600; color: #ff9aa2; }
-@media (max-width: 390px) {
-    h1 { font-size: 1.5rem; }
-    p { font-size: 0.8rem; }
+@media (max-width: 600px) {
+  .container {
+    padding: 10px;
+  }
 }
