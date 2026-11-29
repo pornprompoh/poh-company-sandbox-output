@@ -2,7 +2,7 @@
 
 - Project: Hi
 - Mode: Fix / Revision
-- Test Verification: PASS (exit 0 in 211ms)
+- Test Verification: PASS (exit 0 in 198ms)
 - Start Command: `node server.mjs`
 - Health Path: `/api/health`
 
@@ -11,4 +11,4 @@
 - `server.test.mjs`
 
 ## Notes
-Server runs on 127.0.0.1:4100. API endpoints: /api/health, /api/greeting. Static files served from /public.
+Endpoints: GET /api/health, GET /api/greeting. Static files served from /public. Run with 'npm start' or 'npm test'.
