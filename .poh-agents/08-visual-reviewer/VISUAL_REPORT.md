@@ -5,14 +5,14 @@
 - Overall Status: **PASS**
 - Measured Viewport Metrics: 1440px(scrollWidth=1440/1440px, h1=32px, body=16px) | 390px(scrollWidth=390/390px, h1=24px, body=16px)
 - Uploaded WebP Screenshots (2):
-  - `1440px`: `software-house/love-mook/1440px-1795968453811-1.webp`
-  - `390px`: `software-house/love-mook/390px-1795968454433-2.webp`
+  - `1440px`: `software-house/love-mook/1440px-1795969834539-3.webp`
+  - `390px`: `software-house/love-mook/390px-1795969834993-4.webp`
 
 ## Deterministic Layout Audit
 All 6 deterministic Playwright layout & design-token checks passed across all viewports.
 
 ## Playwright Diagnostics
-Viewport 1440px (1440x900, 8960 bytes WebP):
+Viewport 1440px (1440x900, 8952 bytes WebP):
 - visibleContent=true, horizontalOverflow=false, brokenImages=0
 - pageErrors=0, consoleErrors=0, failedRequests=0
 
