@@ -22,8 +22,8 @@ export function createAppServer() {
     try {
       const content = await fs.readFile(safePath);
       const ext = path.extname(safePath);
-      const mime = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript' };
-      res.writeHead(200, { 'Content-Type': mime[ext] || 'text/plain' });
+      const mime = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript', '.mjs': 'application/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
+      res.writeHead(200, { 'Content-Type': mime[ext] || 'application/octet-stream' });
       res.end(content);
     } catch (e) {
       res.writeHead(404); res.end('Not Found');
