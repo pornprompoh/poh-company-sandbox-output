@@ -1,13 +1,7 @@
 # Backend Dev Handoff
 
 - Project: Mooky
-- Mode: Fix / Revision
-- Test Verification: PASS (exit 0 in 341ms)
-- Start Command: `node server.mjs`
-- Health Path: `/api/health`
-
-## Files Written
-- `index.html`
+- Backend Required: No (static/client-only project)
 
 ## Notes
-The index.html file has been updated. No backend logic changes were required for this UI text update.
+Ensure that the static files are placed in the correct directory (e.g., public/ or dist/) and that the server is running on port 4100 or the port specified by the environment variable PORT.
