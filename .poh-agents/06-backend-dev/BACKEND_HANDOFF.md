@@ -2,12 +2,12 @@
 
 - Project: Love-Mook
 - Mode: Fix / Revision
-- Test Verification: PASS (exit 0 in 349ms)
+- Test Verification: PASS (exit 0 in 410ms)
 - Start Command: `node server.mjs`
 - Health Path: `/api/health`
 
 ## Files Written
-- `server.mjs`
+- `package.json`
 
 ## Notes
-Server now supports extended MIME types for static assets. Run 'node --test server.test.mjs' to verify health and static file serving. API is available at /api/health.
+Server is running on 127.0.0.1:4100. Static files are served from the root directory. API health check is available at /api/health.
