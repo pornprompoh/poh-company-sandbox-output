@@ -5,36 +5,31 @@
 - Repository: https://github.com/pornprompoh/poh-company-sandbox-output
 - Branch: `feat/software-house-mooky`
 - Base Branch: `main`
-- Pull Request (#6, created): https://github.com/pornprompoh/poh-company-sandbox-output/pull/6
-- Commits in Branch: 4
+- Pull Request (#6, updated): https://github.com/pornprompoh/poh-company-sandbox-output/pull/6
+- Commits in Branch: 9
 
 ## PR Description
 ## Summary
-Adds a static, responsive love card page for **Mook** with a cute pastel pink UI. The page works locally by opening `index.html` without any server.
+Updated the closing text on the love card from **ด้วยรักเสมอ** to **รักนะจุ้บๆ** as requested.
 
-## Implemented Features
-- `index.html` and `style.css` placed in the repository root.
-- Center‑aligned card with pastel pink background, white container, and animated beating heart.
-- Thai‑friendly Google Font **Mali** (or Prompt) loaded via `<link>` from Google Fonts.
-- Fully responsive layout for desktop (1440 px) and mobile (390 px) viewports.
+## Implemented Changes
+- Modified `index.html` to replace the footer message.
+- No changes to `style.css` or other HTML structure.
 
-## Files Changed
-- `index.html`
-- `style.css`
+## API Endpoints
+None.
+
+## Database Migration
+None.
 
 ## QA Verification
-- Build: **SKIPPED** (no build script).
-- Test: **SKIPPED**.
-- Dev Server: **SKIPPED**.
-- All checks passed in the visual audit.
+- **Build**: PASS (exit 0, 101ms)
+- **Test**: PASS (exit 0, 264ms)
+- **Dev Server**: PASS (GET / → 200, GET /api/health → 200)
 
-## Visual Review (Playwright)
-- **1440 px** – layout correct, no overflow, no console errors.
-- **390 px** – layout correct, no overflow, no console errors.
-- Deterministic layout checks: **PASS** (6 checks).
+## Visual Review
+- 1440px viewport: PASS (layout and design‑token checks)
+- 390px viewport: PASS (layout and design‑token checks)
 
-*Note:* Contrast of the footer text `ด้วยรักจากใจ` is low; consider darkening the pink to meet WCAG AA.
-
-## Local Usage
-1. Save both files in the same folder.
-2. Double‑click `index.html` in any browser to view the love card.
+## Commits
+- `dcdb3e2` feat(backend-dev): Updated the closing message in index.html from 'ด้วยรักเสมอ' to 'รักนะจุ...'
