@@ -14,6 +14,7 @@ export function createAppServer() {
 
     let filePath = req.url === '/' ? 'index.html' : req.url.slice(1);
     const safePath = path.normalize(path.join(__dirname, filePath));
+if (filePath === 'index.js') { safePath = path.join(__dirname, 'index.js'); }
     
     if (!safePath.startsWith(__dirname)) {
       res.writeHead(403); return res.end('Forbidden');

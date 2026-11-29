@@ -5,8 +5,8 @@
 - Overall Status: **FAIL**
 - Measured Viewport Metrics: 1440px(scrollWidth=1440/1440px, h1=32px, body=16px) | 390px(scrollWidth=390/390px, h1=32px, body=16px)
 - Uploaded WebP Screenshots (2):
-  - `1440px`: `software-house/love-mook/1440px-1795971226199-9.webp`
-  - `390px`: `software-house/love-mook/390px-1795971226849-10.webp`
+  - `1440px`: `software-house/love-mook/1440px-1795972500102-1.webp`
+  - `390px`: `software-house/love-mook/390px-1795972501190-2.webp`
 
 ## Deterministic Layout Audit Findings (Actionable Pixel-Level Feedback)
 - [1440px][ERROR] runtime: Console error: Failed to load resource: the server responded with a status of 404 (Not Found) Fix: Resolve the browser console error on initial render.
