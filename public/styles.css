@@ -6,9 +6,7 @@
   --spacing-16: 16px;
 }
 
-*,
-*::before,
-*::after {
+*, *::before, *::after {
   box-sizing: border-box;
   min-width: 0;
 }
@@ -42,7 +40,7 @@ html, body {
   text-align: center;
 }
 
-@media (max-width: 390px) {
+@media (max-width: 1023px) {
   .greeting { font-size: var(--text-display-mobile); }
 }
 

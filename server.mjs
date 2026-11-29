@@ -1,58 +1,29 @@
-import http from 'node:http';
-import fs from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { createServer } from 'http';
+import { readFile } from 'fs/promises';
+import { join, extname } from 'path';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const PUBLIC_DIR = path.join(__dirname, 'public');
-
+const PORT = 4100;
 const MIME_TYPES = {
   '.html': 'text/html',
   '.css': 'text/css',
-  '.js': 'application/javascript',
-  '.mjs': 'application/javascript',
-  '.json': 'application/json',
-  '.png': 'image/png',
-  '.ico': 'image/x-icon',
-  '.svg': 'image/svg+xml'
+  '.js': 'text/javascript'
 };
 
-export function createAppServer() {
-  return http.createServer(async (req, res) => {
-    const url = new URL(req.url, `http://${req.headers.host}`);
-    
-    if (url.pathname === '/api/health' && req.method === 'GET') {
-      res.writeHead(200, { 'Content-Type': 'application/json' });
-      return res.end(JSON.stringify({ ok: true }));
-    }
-
-    if (url.pathname === '/api/greeting' && req.method === 'GET') {
-      res.writeHead(200, { 'Content-Type': 'application/json' });
-      return res.end(JSON.stringify({ message: 'Hi', alignment: 'center' }));
-    }
-
-    let safePath = path.normalize(url.pathname).replace(/^(\.\.[\\/])+/, '');
-    let filePath = path.join(PUBLIC_DIR, safePath === '/' ? 'index.html' : safePath);
-
-    if (!filePath.startsWith(PUBLIC_DIR)) {
-      res.writeHead(403); return res.end('Forbidden');
-    }
-
+export const createAppServer = () => {
+  return createServer(async (req, res) => {
+    const url = req.url === '/' ? '/index.html' : req.url;
+    const filePath = join(process.cwd(), 'public', url);
     try {
-      const stats = await fs.promises.stat(filePath);
-      if (stats.isDirectory()) filePath = path.join(filePath, 'index.html');
-      const content = await fs.promises.readFile(filePath);
-      const ext = path.extname(filePath);
-      res.writeHead(200, { 'Content-Type': MIME_TYPES[ext] || 'text/plain' });
-      res.end(content);
+      const data = await readFile(filePath);
+      res.writeHead(200, { 'Content-Type': MIME_TYPES[extname(filePath)] || 'text/plain' });
+      res.end(data);
     } catch (err) {
-      res.writeHead(404); res.end('Not Found');
+      res.writeHead(404);
+      res.end('Not Found');
     }
   });
-}
+};
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const port = Number(process.env.PORT) || 4100;
-  const server = createAppServer();
-  server.listen(port, '127.0.0.1', () => console.log(`Server running at http://127.0.0.1:${port}`));
+if (process.env.NODE_ENV !== 'test') {
+  createAppServer().listen(PORT, () => console.log(`Server running at http://127.0.0.1:${PORT}`));
 }
