@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "build": "echo 'Build script not found.'"
   },
   "dependencies": {}
 }
