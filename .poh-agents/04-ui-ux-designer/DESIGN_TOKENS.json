@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "theme": {
+    "background": "#0f172a",
+    "surface": "#1e293b",
+    "textPrimary": "#f8fafc",
+    "accent": "#38bdf8"
+  },
+  "typography": {
+    "headingDesktopPx": 48,
+    "headingMobilePx": 32,
+    "bodyPx": 16,
+    "fontFamily": "Inter, sans-serif"
+  },
+  "layout": {
+    "centered": false,
+    "maxWidthPx": 1200,
+    "allowHorizontalOverflow": false
+  }
+}
