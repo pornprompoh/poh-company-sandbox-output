@@ -8,9 +8,9 @@
 
 ## Directives
 - Project Type: `static_web`
-- Evidence: Owner requested a visual adjustment to the background heart emojis: increase size and decrease density.
-- Root Cause: UI styling adjustment required for background elements.
-- Directive: Adjust CSS for background heart emojis to increase font-size/scale and reduce the total count/density to meet the new visual requirement.
+- Evidence: Owner requested a navigation bar to switch to a second page, and a second page displaying three heart emojis arranged in a row.
+- Root Cause: New feature request for multi-page navigation and specific UI content on page two.
+- Directive: Implement a navigation bar to switch between pages and create a second page containing three heart emojis arranged in a row.
 - Definition of Done:
-  - Background heart emojis are visibly larger than before
-  - Background heart emojis appear less frequently/densely on the screen
+  - Navigation bar is functional and switches to page two
+  - Page two displays exactly three heart emojis in a row

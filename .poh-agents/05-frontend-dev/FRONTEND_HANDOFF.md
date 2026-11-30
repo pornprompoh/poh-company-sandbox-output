@@ -2,11 +2,13 @@
 
 - Project: Test-05
 - Mode: Fix / Revision
-- Build Verification: PASS (exit 0 in 72ms)
+- Build Verification: PASS (exit 0 in 69ms)
+- Static Self-Check: PASS after 1 auto-fix(es)
 
 ## Files Written
+- `public/index.html`
 - `public/styles.css`
 - `public/app.js`
 
 ## Notes
-Reduced falling emoji count from 10 to 5 per click and increased background emoji size by scaling the SVG pattern.
+Added navigation bar and page switching logic. Maintained existing falling emoji functionality.

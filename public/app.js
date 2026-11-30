@@ -1,6 +1,7 @@
-document.addEventListener('DOMContentLoaded', () => {
+function renderPage(page) {
   const app = document.getElementById('app');
-  if (app) {
+  if (app) { app.innerHTML = ''; }
+  if (page === 'home') {
     const h1 = document.createElement('h1');
     h1.textContent = 'ป๋อรัก Mook นะจุ้บๆ';
     const btn = document.createElement('button');
@@ -17,8 +18,14 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => span.remove(), 4000);
       }
     };
-    app.innerHTML = '';
     app.appendChild(h1);
     app.appendChild(btn);
+  } else {
+    const div = document.createElement('div');
+    div.className = 'heart-row';
+    div.textContent = '❤️❤️❤️';
+    app.appendChild(div);
   }
-});
+}
+
+document.addEventListener('DOMContentLoaded', () => renderPage('home'));
