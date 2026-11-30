@@ -4,4 +4,4 @@
 - Backend Required: No (static/client-only project)
 
 ## Notes
-No backend API endpoints or persistence required.
+No API endpoints. Serve static frontend files from public directory. Run tests with 'node --test server.test.mjs'.
