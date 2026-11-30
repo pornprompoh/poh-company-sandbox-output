@@ -1,0 +1,13 @@
+{
+  "name": "test-05",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node --check server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test server.test.mjs"
+  },
+  "dependencies": {},
+  "type": "module"
+}
