@@ -8,10 +8,10 @@
 
 ## Directives
 - Project Type: `static_web`
-- Evidence: Owner requires interactivity on the three hearts in page two (random love messages) and reports previous issues with asset loading (CSS/JS).
-- Root Cause: Missing event listeners for heart elements and lack of randomized text display logic in the current frontend implementation.
-- Directive: Implement click event listeners on the three hearts in page two to trigger randomized love messages and ensure all CSS/JS assets are correctly linked for local file loading.
+- Evidence: Owner requires rapid-fire interaction for three hearts on page two, randomized love messages, and a feature where clicking empty space clears the messages.
+- Root Cause: Missing event delegation for rapid-fire clicks and global click listener to clear messages on empty space.
+- Directive: Implement event listeners on hearts for rapid-fire message display and a global click handler to clear messages when clicking empty space.
 - Definition of Done:
-  - Clicking each of the three hearts displays a unique random love message
-  - CSS and JS files load correctly when opening index.html locally
-  - No console errors regarding asset paths or script execution
+  - Hearts support rapid-fire clicks with randomized messages
+  - Clicking empty space clears any visible love messages
+  - CSS/JS assets load correctly via relative paths

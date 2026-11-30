@@ -9,23 +9,23 @@
 - Commits in Branch: 15
 
 ## PR Description
-1. **Feature Summary**: Adjusted the paths of CSS and JS files in `public/index.html` to support local file system access, ensuring that the web page loads correctly when opened directly via `index.html`. This change is purely frontend-related and does not affect the backend or database configurations.
+1. **Feature Summary**: Added interactive heart elements on the second page that display random love messages when clicked. Ensured all assets are correctly linked via relative paths using HTML, CSS, and Vanilla JavaScript.
 
 2. **API Endpoints**: None.
 
 3. **Database Migrations**: None.
 
 4. **QA Verification**: 
-   - **Build**: PASS (exit 0 in 98ms)
-   - **Test**: PASS (exit 0 in 304ms)
-   - **Dev Server**: PASS (GET / -> HTTP 200 on port 4100; GET /api/health -> HTTP 200)
+   - **Build**: PASS (exit 0 in 69ms)
+   - **Test**: PASS (exit 0 in 245ms)
+   - **Dev Server**: PASS (GET / -> HTTP 200 on port 4100)
 
 5. **Visual Review**: 
    - 1440px: PASS
    - 390px: PASS
 
 6. **Local Run Commands**:
-   ```sh
-   npm run build
+   ```
    npm run start
+   npm run test
    ```
