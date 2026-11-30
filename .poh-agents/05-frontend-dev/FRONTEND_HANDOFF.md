@@ -6,6 +6,7 @@
 
 ## Files Written
 - `public/app.js`
+- `public/styles.css`
 
 ## Notes
-Removed the English paragraph element from the DOM in app.js to satisfy the requirement of removing English text below the main heading.
+Implemented emoji rain using fixed-position spans with CSS animations. Used pointer-events: none to ensure the UI remains interactive during rapid clicks.

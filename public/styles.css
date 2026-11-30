@@ -71,3 +71,28 @@ button:focus-visible {
   outline: 2px solid var(--text-primary);
   outline-offset: 4px;
 }
+
+.love-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 18px;
+  background: var(--accent-color);
+  border: none;
+  border-radius: var(--border-radius);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.falling-emoji {
+  position: fixed;
+  top: -50px;
+  font-size: 24px;
+  pointer-events: none;
+  animation: fall linear forwards;
+  z-index: 1000;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}
