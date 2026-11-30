@@ -1,0 +1,9 @@
+:root { --bg: #0f172a; --surface: #1e293b; --text: #f8fafc; --accent: #38bdf8; }
+body { background: var(--bg); color: var(--text); font-family: Inter, sans-serif; margin: 0; padding: 20px; box-sizing: border-box; overflow-x: hidden; }
+.container { max-width: 1200px; margin: 0 auto; }
+h1 { font-size: 48px; text-align: center; }
+.kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
+.card { background: var(--surface); padding: 16px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); display: flex; justify-content: space-between; align-items: center; }
+#transaction-form { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
+button { min-height: 44px; padding: 0 16px; cursor: pointer; background: var(--accent); border: none; border-radius: 4px; font-weight: 600; }
+@media (max-width: 768px) { h1 { font-size: 32px; } .kpi-grid { grid-template-columns: 1fr; } }
