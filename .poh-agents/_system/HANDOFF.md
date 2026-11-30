@@ -1,15 +1,16 @@
 # CEO / Manager Handoff
 
 - Project: Test-05
-- Mode: New Project
-- Action: `PROCEED`
-- Next Node: `ui_designer`
+- Mode: Revision / Feedback Loop
+- Action: `REROUTE`
+- Next Node: `frontend_dev`
 - Retries: 0/3
 
 ## Directives
 - Project Type: `static_web`
-- Evidence: New project request received: Create a romantic website for 'Mook' with a pink theme. No design or code exists yet.
-- Directive: Design a romantic, pink-themed UI layout for a website dedicated to 'Mook' that includes space for a heartfelt message and photos.
+- Evidence: Owner requested a text content update from 'รัก mook นะครับ' to 'ป๋อรัก Mook นะจุ้บๆ' on the existing romantic website project.
+- Root Cause: Content update required to match the latest owner request.
+- Directive: Update the main text content on the website to display 'ป๋อรัก Mook นะจุ้บๆ' instead of the previous message while maintaining the pink-themed romantic design.
 - Definition of Done:
-  - UI design concept approved with pink color palette
-  - Layout wireframe ready for frontend implementation
+  - Website displays the exact text 'ป๋อรัก Mook นะจุ้บๆ'
+  - UI remains pink-themed and responsive
