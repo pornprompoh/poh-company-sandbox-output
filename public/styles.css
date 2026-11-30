@@ -1,0 +1,66 @@
+:root {
+  --bg-color: #FFF0F5;
+  --surface-color: #FFFFFF;
+  --text-primary: #880E4F;
+  --text-secondary: #D81B60;
+  --accent-color: #F48FB1;
+  --border-radius: 24px;
+  --spacing-base: 8px;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: var(--font-body);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 64px;
+  color: var(--text-primary);
+}
+
+h1@media (max-width: 768px) {
+  font-size: 40px;
+}
+
+#app {
+  text-align: center;
+}
+
+.loading {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+.empty {
+  font-size: 24px;
+  color: var(--text-secondary);
+}
+
+.error {
+  background-color: #D32F2F;
+  color: white;
+  padding: 10px;
+  border-radius: var(--border-radius);
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 4px;
+}
