@@ -3,12 +3,12 @@
 - Project: Test-05
 - Overall Status: **PASS**
 - Verdict: `PASS`
-- Timestamp: 2026-11-30T10:02:16.506Z
+- Timestamp: 2026-11-30T10:02:53.154Z
 
 ## Verification Gates
-- **Build** [PASS]: exit 0 (714ms)
-- **Test** [SKIPPED]: Static web frontend (no backend tests)
-- **Dev Server** [SKIPPED]: No start/dev/preview script in package.json
+- **Build** [PASS]: exit 0 (90ms)
+- **Test** [PASS]: exit 0 (337ms)
+- **Dev Server** [PASS]: GET / -> HTTP 200 on port 4100; GET /api/health -> HTTP 200
 
 ## QA Forensic Verdict (JSON)
 ```json
@@ -18,19 +18,19 @@
   "gates": {
     "build": {
       "status": "PASS",
-      "evidence": "exit 0 (714ms)"
+      "evidence": "exit 0 (90ms)"
     },
     "unit_api_tests": {
-      "status": "SKIPPED",
-      "evidence": "Static web frontend (no backend tests)"
+      "status": "PASS",
+      "evidence": "exit 0 (337ms)"
     },
     "live_server_probe": {
-      "status": "SKIPPED",
-      "port": null,
-      "get_root_status": null,
-      "get_health_status": null,
+      "status": "PASS",
+      "port": 4100,
+      "get_root_status": 200,
+      "get_health_status": 200,
       "auto_killed": true,
-      "evidence": "No start/dev/preview script in package.json"
+      "evidence": "GET / -> HTTP 200 on port 4100; GET /api/health -> HTTP 200"
     }
   },
   "workspace_html_paths": [
