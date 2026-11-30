@@ -1,22 +1,12 @@
 document.addEventListener('DOMContentLoaded', () => {
   const app = document.getElementById('app');
   if (app) {
-    fetch('/api/data').then(response => {
-  if (!response.ok) {
-    throw new Error('Network response was not ok');
-  }
-  return response.json();
-})
-      .then(response => response.json())
-      .then(data => {
-        if (data.message) {
-          app.textContent = data.message;
-        } else {
-          app.textContent = 'Error';
-        }
-      })
-      .catch(error => {
-        app.textContent = 'Error';
-      });
+    const h1 = document.createElement('h1');
+    h1.textContent = 'รัก Mook นะครับ';
+    const p = document.createElement('p');
+    p.textContent = 'You are my sunshine!';
+    app.innerHTML = '';
+    app.appendChild(h1);
+    app.appendChild(p);
   }
 });
