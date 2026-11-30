@@ -4,4 +4,4 @@
 - Backend Required: No (static/client-only project)
 
 ## Notes
-Backend is stable. Frontend handles the emoji rain logic via public/app.js. Run 'npm test' to verify server lifecycle and health endpoint.
+Backend is stable. Frontend changes (emoji size/count) are handled by the frontend team. Run 'npm test' to verify server health.
