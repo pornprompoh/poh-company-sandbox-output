@@ -8,9 +8,10 @@
 
 ## Directives
 - Project Type: `static_web`
-- Evidence: Owner requested a navigation bar to switch to a second page, and a second page displaying three heart emojis arranged in a row.
-- Root Cause: New feature request for multi-page navigation and specific UI content on page two.
-- Directive: Implement a navigation bar to switch between pages and create a second page containing three heart emojis arranged in a row.
+- Evidence: Owner requested to restrict the technology stack to HTML, CSS, and Java only, replacing any existing frameworks or non-compliant scripts.
+- Root Cause: Owner requested a technology stack migration to HTML, CSS, and Java.
+- Directive: Refactor the project to use only HTML, CSS, and Java. Remove any non-compliant technologies while maintaining existing features like the navigation bar and heart emoji animations.
 - Definition of Done:
-  - Navigation bar is functional and switches to page two
-  - Page two displays exactly three heart emojis in a row
+  - Project codebase strictly uses HTML, CSS, and Java only
+  - All existing features (navigation, heart animations) remain functional
+  - No external frameworks or non-compliant languages present

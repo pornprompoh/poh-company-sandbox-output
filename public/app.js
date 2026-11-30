@@ -8,7 +8,7 @@ function renderPage(page) {
     btn.textContent = 'กดตรงนี้เพื่อบอกรัก';
     btn.className = 'love-btn';
     btn.onclick = () => {
-      for (let i = 0; i < 5; i++) {
+      for (let i = 0; i < 10; i++) {
         const span = document.createElement('span');
         span.textContent = ['💖', '💕', '💗', '💓', '💞'][Math.floor(Math.random() * 5)];
         span.className = 'falling-emoji';
@@ -27,5 +27,4 @@ function renderPage(page) {
     app.appendChild(div);
   }
 }
-
 document.addEventListener('DOMContentLoaded', () => renderPage('home'));
