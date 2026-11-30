@@ -8,9 +8,10 @@
 
 ## Directives
 - Project Type: `static_web`
-- Evidence: Owner requested a text content update from 'รัก mook นะครับ' to 'ป๋อรัก Mook นะจุ้บๆ' on the existing romantic website project.
-- Root Cause: Content update required to match the latest owner request.
-- Directive: Update the main text content on the website to display 'ป๋อรัก Mook นะจุ้บๆ' instead of the previous message while maintaining the pink-themed romantic design.
+- Evidence: Owner requested a background update to include pink heart emojis, following previous text content updates.
+- Root Cause: New visual requirement for background styling.
+- Directive: Update the CSS background to include a pattern or repeating pink heart emojis (💖) while maintaining the existing 'ป๋อรัก Mook นะจุ้บๆ' text and pink theme.
 - Definition of Done:
-  - Website displays the exact text 'ป๋อรัก Mook นะจุ้บๆ'
-  - UI remains pink-themed and responsive
+  - Background displays pink heart emojis
+  - Text 'ป๋อรัก Mook นะจุ้บๆ' is still visible
+  - UI remains responsive and pink-themed
