@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.textContent = 'กดตรงนี้เพื่อบอกรัก';
     btn.className = 'love-btn';
     btn.onclick = () => {
-      for (let i = 0; i < 10; i++) {
+      for (let i = 0; i < 5; i++) {
         const span = document.createElement('span');
         span.textContent = ['💖', '💕', '💗', '💓', '💞'][Math.floor(Math.random() * 5)];
         span.className = 'falling-emoji';

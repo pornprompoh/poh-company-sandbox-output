@@ -9,11 +9,24 @@
 - Commits in Branch: 15
 
 ## PR Description
-1. **Feature Summary**: Removed the English text 'You are my sunshine!' and replaced it with 'ป๋อรัก Mook นะจุ้บๆ'. Added a repeating heart emoji background pattern to the body using CSS. Ensured the backend remains stable as the requested text change is handled entirely on the frontend. 2. **API Endpoints**: GET /api/health (200 OK), GET / (200 HTML). 3. **Database Migrations**: None. 4. **QA Verification**: Build [PASS], Test [PASS], Dev Server [PASS]. 5. **Visual Review**: 1440px (scrollWidth=1440/1440px, h1=64px, body=16px) | 390px (scrollWidth=390/390px, h1=40px, body=16px). 6. **Local Run Commands**:
-```
-# Build and start the project
-npm run build
-npm run start
-# Run tests
-npm run test
-```
+1. **Feature Summary**: Added a button that, when clicked, triggers an emoji rain effect with heart emojis falling from the top of the screen. The effect supports rapid clicks, creating a fun and interactive experience for users.
+
+2. **API Endpoints**: None.
+
+3. **Database Migrations**: None.
+
+4. **QA Verification**: 
+   - **Build**: PASS (exit 0 in 75ms)
+   - **Test**: PASS (exit 0 in 322ms)
+   - **Dev Server**: PASS (GET / -> HTTP 200 on port 4100)
+
+5. **Visual Review**: 
+   - 1440px: PASS
+   - 390px: PASS
+
+6. **Local Run Commands**: 
+   ```
+   npm install
+   npm run build
+   npm start
+   ```

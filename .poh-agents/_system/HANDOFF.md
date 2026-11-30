@@ -8,10 +8,9 @@
 
 ## Directives
 - Project Type: `static_web`
-- Evidence: Owner requested a new interactive feature: a button that triggers a shower of 'love-themed' emojis from the top of the screen, supporting rapid clicking.
-- Root Cause: New feature request for interactive UI element.
-- Directive: Implement a button that triggers a falling animation of love-themed emojis from the top of the screen, ensuring the animation handles rapid, concurrent clicks without performance lag.
+- Evidence: Owner requested a visual adjustment to the background heart emojis: increase size and decrease density.
+- Root Cause: UI styling adjustment required for background elements.
+- Directive: Adjust CSS for background heart emojis to increase font-size/scale and reduce the total count/density to meet the new visual requirement.
 - Definition of Done:
-  - Button is visible and functional
-  - Clicking the button triggers a shower of love-themed emojis
-  - Animation supports rapid clicking (spamming) without UI freezing
+  - Background heart emojis are visibly larger than before
+  - Background heart emojis appear less frequently/densely on the screen
