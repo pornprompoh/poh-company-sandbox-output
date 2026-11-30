@@ -9,24 +9,23 @@
 - Commits in Branch: 15
 
 ## PR Description
-1. **Feature Summary**: Updated the main greeting text to 'ป๋อรัก Mook นะจุ้บๆ' as requested.
+1. **Feature Summary**: Added a heart emoji background pattern to the body using CSS for a more visually appealing design.
 
 2. **API Endpoints**: None.
 
 3. **Database Migrations**: None.
 
 4. **QA Verification**: 
-   - **Build**: PASS (exit 0 in 73ms)
-   - **Test**: PASS (exit 0 in 319ms)
-   - **Dev Server**: PASS (GET / -> HTTP 200 on port 4100; GET /api/health -> HTTP 200)
+   - **Build** [PASS]: exit 0 (67ms)
+   - **Test** [PASS]: exit 0 (256ms)
+   - **Dev Server** [PASS]: GET / -> HTTP 200 on port 4100
 
 5. **Visual Review**: 
-   - 1440px: PASS (scrollWidth=1440/1440px, h1=64px, body=16px)
-   - 390px: PASS (scrollWidth=390/390px, h1=40px, body=16px)
+   - 1440px: `software-house/test-05/1440px-1796033172427-19.webp`
+   - 390px: `software-house/test-05/390px-1796033173002-20.webp`
 
 6. **Local Run Commands**:
-   ```sh
-   npm install
+   ```
    npm run build
-   npm start
+   npm run start
    ```

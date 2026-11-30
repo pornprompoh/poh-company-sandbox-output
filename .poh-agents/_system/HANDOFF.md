@@ -8,10 +8,10 @@
 
 ## Directives
 - Project Type: `static_web`
-- Evidence: Owner requested a background update to include pink heart emojis, following previous text content updates.
-- Root Cause: New visual requirement for background styling.
-- Directive: Update the CSS background to include a pattern or repeating pink heart emojis (💖) while maintaining the existing 'ป๋อรัก Mook นะจุ้บๆ' text and pink theme.
+- Evidence: Owner requested to remove English text located below the phrase 'ป๋อรักมุก' in the existing UI.
+- Root Cause: UI content update required to remove redundant English text elements.
+- Directive: Remove all English text elements positioned below the text 'ป๋อรักมุก' while maintaining the current pink theme and heart emoji background.
 - Definition of Done:
-  - Background displays pink heart emojis
-  - Text 'ป๋อรัก Mook นะจุ้บๆ' is still visible
-  - UI remains responsive and pink-themed
+  - English text below 'ป๋อรักมุก' is completely removed
+  - UI layout remains intact and responsive
+  - Pink theme and heart emoji background are preserved
