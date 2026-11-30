@@ -4,4 +4,4 @@
 - Backend Required: No (static/client-only project)
 
 ## Notes
-Backend is stable. Frontend logic for heart interactions is handled in public/app.js. Run 'npm test' to verify server health and static file serving.
+Backend is stable. Frontend logic in public/app.js handles the heart-click message toggling and global click-to-clear behavior as requested.
