@@ -8,10 +8,10 @@
 
 ## Directives
 - Project Type: `static_web`
-- Evidence: Owner requested to restrict the technology stack to HTML, CSS, and Java only, replacing any existing frameworks or non-compliant scripts.
-- Root Cause: Owner requested a technology stack migration to HTML, CSS, and Java.
-- Directive: Refactor the project to use only HTML, CSS, and Java. Remove any non-compliant technologies while maintaining existing features like the navigation bar and heart emoji animations.
+- Evidence: User reports that CSS and JS are not loading when opening index.html directly, likely due to incorrect file path references or relative pathing issues after the recent stack migration.
+- Root Cause: Relative paths for external CSS/JS files are likely broken or incorrectly linked in the HTML structure.
+- Directive: Fix the file paths for CSS and JS in index.html to ensure they load correctly when opening the file locally. Verify that all assets are correctly linked and functional.
 - Definition of Done:
-  - Project codebase strictly uses HTML, CSS, and Java only
-  - All existing features (navigation, heart animations) remain functional
-  - No external frameworks or non-compliant languages present
+  - CSS styles are applied correctly upon opening index.html
+  - JavaScript animations and interactivity function as expected
+  - No console errors regarding missing asset files
