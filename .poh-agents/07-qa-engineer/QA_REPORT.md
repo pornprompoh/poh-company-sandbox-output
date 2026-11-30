@@ -3,12 +3,12 @@
 - Project: Test-05
 - Overall Status: **PASS**
 - Verdict: `PASS`
-- Timestamp: 2026-11-30T10:15:35.624Z
+- Timestamp: 2026-11-30T10:17:09.037Z
 
 ## Verification Gates
-- **Build** [PASS]: exit 0 (72ms)
-- **Test** [PASS]: exit 0 (304ms)
-- **Dev Server** [PASS]: GET / -> HTTP 200 on port 4100; GET /api/health -> HTTP 200
+- **Build** [PASS]: exit 0 (59ms)
+- **Test** [PASS]: exit 0 (245ms)
+- **Dev Server** [PASS]: GET / -> HTTP 200 on port 4100
 
 ## QA Forensic Verdict (JSON)
 ```json
@@ -18,11 +18,11 @@
   "gates": {
     "build": {
       "status": "PASS",
-      "evidence": "exit 0 (72ms)"
+      "evidence": "exit 0 (59ms)"
     },
     "unit_api_tests": {
       "status": "PASS",
-      "evidence": "exit 0 (304ms)"
+      "evidence": "exit 0 (245ms)"
     },
     "live_server_probe": {
       "status": "PASS",
@@ -30,7 +30,7 @@
       "get_root_status": 200,
       "get_health_status": 200,
       "auto_killed": true,
-      "evidence": "GET / -> HTTP 200 on port 4100; GET /api/health -> HTTP 200"
+      "evidence": "GET / -> HTTP 200 on port 4100"
     }
   },
   "workspace_html_paths": [
