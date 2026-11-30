@@ -4,4 +4,4 @@
 - Backend Required: No (static/client-only project)
 
 ## Notes
-Backend is stable. Frontend changes were handled by the UI layer to remove the English text. API endpoints: GET /api/health (200 OK), GET / (200 HTML).
+Backend is stable. Frontend handles the emoji rain logic via public/app.js. Run 'npm test' to verify server lifecycle and health endpoint.
