@@ -8,10 +8,10 @@
 
 ## Directives
 - Project Type: `static_web`
-- Evidence: User reports that CSS and JS are not loading when opening index.html directly, likely due to incorrect file path references or relative pathing issues after the recent stack migration.
-- Root Cause: Relative paths for external CSS/JS files are likely broken or incorrectly linked in the HTML structure.
-- Directive: Fix the file paths for CSS and JS in index.html to ensure they load correctly when opening the file locally. Verify that all assets are correctly linked and functional.
+- Evidence: Owner requires interactivity on the three hearts in page two (random love messages) and reports previous issues with asset loading (CSS/JS).
+- Root Cause: Missing event listeners for heart elements and lack of randomized text display logic in the current frontend implementation.
+- Directive: Implement click event listeners on the three hearts in page two to trigger randomized love messages and ensure all CSS/JS assets are correctly linked for local file loading.
 - Definition of Done:
-  - CSS styles are applied correctly upon opening index.html
-  - JavaScript animations and interactivity function as expected
-  - No console errors regarding missing asset files
+  - Clicking each of the three hearts displays a unique random love message
+  - CSS and JS files load correctly when opening index.html locally
+  - No console errors regarding asset paths or script execution

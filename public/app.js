@@ -23,7 +23,14 @@ function renderPage(page) {
   } else {
     const div = document.createElement('div');
     div.className = 'heart-row';
-    div.textContent = '❤️❤️❤️';
+    const messages = ['รักมุกที่สุดเลย', 'มุกน่ารักที่สุดในโลก', 'ป๋อรักมุกนะจุ้บๆ', 'คิดถึงมุกจัง', 'มุกคือหัวใจของป๋อ'];
+    ['❤️', '❤️', '❤️'].forEach(h => {
+      const span = document.createElement('span');
+      span.textContent = h;
+      span.style.cursor = 'pointer';
+      span.onclick = () => alert(messages[Math.floor(Math.random() * messages.length)]);
+      div.appendChild(span);
+    });
     app.appendChild(div);
   }
 }
