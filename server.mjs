@@ -12,7 +12,8 @@ export function createAppServer() {
       return res.end(JSON.stringify({ ok: true }));
     }
 
-    let filePath = path.join(__dirname, 'public', req.url === '/' ? 'index.html' : req.url);
+    let urlPath = req.url === '/' ? 'index.html' : req.url.replace(/^\//, '');
+    let filePath = path.join(__dirname, 'public', urlPath);
     try {
       const stats = await fs.stat(filePath);
       if (stats.isFile()) {
